@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>StudyBuddy</h2>
+
+            <nav>
+                <a href="#" class="active" onclick="showSection('timetable', this)">Class Timetable</a>
+
+                <a href="#" onclick="showSection('todo', this)">To-do List</a>
+
+                <a href="#" onclick="showSection('timer', this)">Study Timer</a>
+
+                <a href="#" onclick="showSection('profile', this)">Manage Profile</a>
+
+                <a href="login.html" id="logout">Logout</a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+
+            <h1>Welcome to StudyBuddy</h1>
+
+            
+            <!-- Timetable -->
+            <section id="timetable" class="dashboard-section">
+
+                <h2>Class Timetable</h2>
+                <p>Your weekly class schedule</p>
+
+                <div class="timetable-container">
+
+                    <table class="timetable">
+
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>7 AM - 9 AM</th>
+                                <th>10 AM - 12 PM</th>
+                                <th>1 PM - 3 PM</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sunday</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                                <td class="mcct">CIS093-1<br>(MCCT)</td>
+                                <td>-</td>
+                            </tr>
+
+                            <tr>
+                                <td>Monday</td>
+                                <td class="mcct">CIS093-1<br>(MCCT)</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                            </tr>
+
+                            <tr>
+                                <td>Tuesday</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                                <td class="mcct">CIS093-1<br>(MCCT)</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                            </tr>
+
+                            <tr>
+                                <td>Wednesday</td>
+                                <td colspan="3" class="holiday">Holiday</td>
+                            </tr>
+
+                            <tr>
+                                <td>Thursday</td>
+                                <td class="mcct">CIS093-1<br>(MCCT)</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                                <td>-</td>
+                            </tr>
+
+                            <tr>
+                                <td>Friday</td>
+                                <td class="fse">CIS092-1<br>(FSE)</td>
+                                <td class="mcct">CIS093-1<br>(MCCT)</td>
+                                <td class="mcct">CIS093-1<br>(MCCT)</td>
+                            </tr>
+
+                            <tr>
+                                <td>Saturday</td>
+                                <td colspan="3" class="holiday">Holiday</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="subject-legend">
+                    <span class="legend-fse">FSE</span> Fundamentals of Software Engineering
+
+                    <span class="legend-mcct">MCCT</span> Mathematics and Concepts for Computational Thinking
+                </div>
+
+            </section>
+            <!-- To-do List -->
+            <section id="todo" class="dashboard-section" hidden>
+                <h2>To-do List</h2>
+                <p>Manage your daily tasks</p>
+
+                <div class="task-input">
+                    <input type="text" id="taskInput" placeholder="Enter your task">
+                    <button onclick="addTask()">Add Task</button>
+                </div>
+
+                <ul id="taskList"></ul>
+            </section>
+
+            <!-- Study Timer -->
+            <section id="timer" class="dashboard-section" hidden>
+                <h2>Study Timer</h2>
+
+                <div class="timer-box">
+                    <h1 id="time">25:00</h1>
+
+                    <button onclick="startTimer()">Start</button>
+                    <button onclick="pauseTimer()">Pause</button>
+                    <button onclick="resetTimer()">Reset</button>
+                </div>
+            </section>
+
+            
+        <!-- Manage Profile -->
+        <section id="profile" class="dashboard-section" hidden>
+
+            <h2>Manage Profile</h2>
+
+            <div class="profile-container">
+
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="profile-details">
+
+                    <label>Full Name</label>
+                    <input type="text" id="profileName" readonly>
+
+                    <label>Email Address</label>
+                    <input type="email" id="profileEmail" readonly>
+
+                    <label>Password</label>
+                    <input type="password" value="********" readonly>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

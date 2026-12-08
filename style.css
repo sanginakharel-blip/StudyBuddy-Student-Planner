@@ -1,0 +1,504 @@
+
+/* ==============================
+   GENERAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f0fc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ==============================
+   LOGIN AND REGISTER CONTAINER
+============================== */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    min-height: 550px;
+    display: flex;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(120, 90, 160, 0.15);
+}
+
+
+/* LEFT SECTION */
+
+.left-section {
+    width: 45%;
+    background-color: #e9ddfa;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #45336e;
+    gap: 20px;
+}
+
+.left-section h1 {
+    font-size: 38px;
+}
+
+.left-section p {
+    font-size: 17px;
+}
+
+.left-section i {
+    font-size: 120px;
+    margin-top: 30px;
+}
+
+
+/* RIGHT SECTION */
+
+.right-section {
+    width: 55%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+.login-icon {
+    font-size: 45px;
+    color: #9b85cf;
+    margin-bottom: 15px;
+}
+
+.login-form h2 {
+    font-size: 30px;
+    color: #45336e;
+    margin-bottom: 30px;
+}
+
+
+/* INPUT FIELDS */
+
+.input-box {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #d8c8f5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    margin-bottom: 15px;
+}
+
+.input-box i {
+    color: #9481bc;
+    margin-right: 12px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+
+/* REMEMBER ME */
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0 25px;
+    font-size: 14px;
+    color: #45336e;
+}
+
+
+/* BUTTONS */
+
+button {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 12px;
+    background-color: #a48bd4;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8e72c4;
+}
+
+
+/* REGISTER LINK */
+
+.register-link {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #45336e;
+}
+
+.register-link a {
+    color: #9854b5;
+    margin-left: 5px;
+}
+
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f0fc;
+}
+
+
+/* FIXED SIDEBAR */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #e9ddfa;
+    padding: 30px 20px;
+    overflow-y: auto;
+    z-index: 100;
+}
+
+.sidebar h2 {
+    color: #45336e;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #45336e;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background-color: white;
+}
+
+
+/* MAIN CONTENT */
+
+.dashboard-content {
+    flex: 1;
+    margin-left: 240px;
+    padding: 40px;
+    min-width: 0;
+}
+
+.dashboard-content > h1 {
+    color: #45336e;
+    margin-bottom: 30px;
+}
+
+
+/* DASHBOARD SECTIONS */
+
+.dashboard-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(120, 90, 160, 0.10);
+    max-width: 1000px;
+}
+
+.dashboard-section h2 {
+    color: #45336e;
+    margin-bottom: 15px;
+}
+
+.dashboard-section p {
+    color: #777;
+}
+
+
+/* ==============================
+   MANAGE PROFILE
+============================== */
+
+.profile-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.profile-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #e9ddfa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8e72c4;
+    font-size: 45px;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 350px;
+}
+
+.profile-details label {
+    color: #45336e;
+    font-weight: bold;
+}
+
+.profile-details input {
+    padding: 12px;
+    border: 1px solid #d8c8f5;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background-color: #faf8fd;
+}
+
+
+/* ==============================
+   TO-DO LIST
+============================== */
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d8c8f5;
+    border-radius: 8px;
+    outline: none;
+}
+
+#taskList {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+#taskList li {
+    margin-bottom: 12px;
+    color: #45336e;
+}
+
+
+/* ==============================
+   DASHBOARD BUTTONS
+============================== */
+
+.dashboard-section button {
+    background-color: #a48bd4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dashboard-section button:hover {
+    background-color: #8e72c4;
+}
+
+
+/* ==============================
+   STUDY TIMER
+============================== */
+
+.timer-box {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.timer-box h1 {
+    font-size: 55px;
+    color: #8e72c4;
+    margin-bottom: 20px;
+}
+
+.timer-box button {
+    margin: 5px;
+}
+
+
+/* ==============================
+   CLASS TIMETABLE
+============================== */
+
+.timetable-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.timetable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 8px;
+    text-align: center;
+}
+
+.timetable th {
+    background-color: #e9ddfa;
+    color: #45336e;
+    padding: 15px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.timetable td {
+    padding: 18px 10px;
+    border-radius: 8px;
+    background-color: #faf8fd;
+    color: #45336e;
+    font-size: 13px;
+    font-weight: bold;
+    min-width: 100px;
+}
+
+.timetable td:first-child {
+    background-color: #e9ddfa;
+}
+
+.timetable .fse {
+    background-color: #e8e0fa;
+    color: #654c9b;
+}
+
+.timetable .mcct {
+    background-color: #fce8f1;
+    color: #a34f79;
+}
+
+.timetable .holiday {
+    background-color: #e5f2e9;
+    color: #477653;
+}
+
+
+/* SUBJECT LEGEND */
+
+.subject-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    color: #777;
+    font-size: 12px;
+}
+
+.legend-fse,
+.legend-mcct {
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.legend-fse {
+    background-color: #e8e0fa;
+    color: #654c9b;
+}
+
+.legend-mcct {
+    background-color: #fce8f1;
+    color: #a34f79;
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 650px) {
+
+    /* Login and Register */
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+        padding: 35px 20px;
+    }
+
+    .left-section i {
+        font-size: 65px;
+        margin-top: 10px;
+    }
+
+
+    /* Dashboard */
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar nav {
+        gap: 5px;
+    }
+
+    .dashboard-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .dashboard-section {
+        padding: 20px;
+    }
+
+    .profile-container {
+        flex-direction: column;
+    }
+
+    .profile-details {
+        width: 100%;
+    }
+}
